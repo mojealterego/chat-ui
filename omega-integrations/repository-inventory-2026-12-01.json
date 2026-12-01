@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "authenticated GitHub repository list",
-  "scope": "mojealterego",
+  "scope": "public repositories only",
   "coverage": {
     "requested": 758,
     "unique": 100,
@@ -16,18 +16,10 @@
       0,
       0,
       0
-    ]
+    ],
+    "public": 96
   },
   "classification": "name heuristic; not code/license audit",
-  "stats": {
-    "mcp": 6,
-    "memory": 2,
-    "agents": 11,
-    "inference": 3,
-    "creative": 9,
-    "android": 5,
-    "infra": 2
-  },
   "items": [
     {
       "id": "1359571180",
@@ -662,20 +654,6 @@
       "enabled": false
     },
     {
-      "id": "1358605731",
-      "name": "IBM-Cloud-automation",
-      "repository": "mojealterego/IBM-Cloud-automation",
-      "branch": "main",
-      "visibility": "private",
-      "archived": false,
-      "size_kib": 397,
-      "groups": [
-        "infra"
-      ],
-      "review": "metadata_only",
-      "enabled": false
-    },
-    {
       "id": "1358023715",
       "name": "ID-Xbox-Grants",
       "repository": "mojealterego/ID-Xbox-Grants",
@@ -708,20 +686,6 @@
       "archived": false,
       "size_kib": 169,
       "groups": [],
-      "review": "metadata_only",
-      "enabled": false
-    },
-    {
-      "id": "1359890823",
-      "name": "Knowledge-projects",
-      "repository": "mojealterego/Knowledge-projects",
-      "branch": "main",
-      "visibility": "private",
-      "archived": false,
-      "size_kib": 38389,
-      "groups": [
-        "memory"
-      ],
       "review": "metadata_only",
       "enabled": false
     },
@@ -826,21 +790,6 @@
       "groups": [
         "mcp",
         "agents"
-      ],
-      "review": "metadata_only",
-      "enabled": false
-    },
-    {
-      "id": "1357910215",
-      "name": "MCP-Server-Eleven-Labs",
-      "repository": "mojealterego/MCP-Server-Eleven-Labs",
-      "branch": "main",
-      "visibility": "private",
-      "archived": false,
-      "size_kib": 119,
-      "groups": [
-        "mcp",
-        "infra"
       ],
       "review": "metadata_only",
       "enabled": false
@@ -1002,18 +951,6 @@
       "groups": [
         "android"
       ],
-      "review": "metadata_only",
-      "enabled": false
-    },
-    {
-      "id": "1357743068",
-      "name": "Problemy-milenijne",
-      "repository": "mojealterego/Problemy-milenijne",
-      "branch": "main",
-      "visibility": "private",
-      "archived": false,
-      "size_kib": 640,
-      "groups": [],
       "review": "metadata_only",
       "enabled": false
     },
