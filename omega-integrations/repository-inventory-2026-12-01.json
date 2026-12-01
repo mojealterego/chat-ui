@@ -1,0 +1,1305 @@
+{
+  "schema": 1,
+  "source": "authenticated GitHub repository list",
+  "scope": "mojealterego",
+  "coverage": {
+    "requested": 758,
+    "unique": 100,
+    "raw": 100,
+    "pages": [
+      100,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "classification": "name heuristic; not code/license audit",
+  "stats": {
+    "mcp": 6,
+    "memory": 2,
+    "agents": 11,
+    "inference": 3,
+    "creative": 9,
+    "android": 5,
+    "infra": 2
+  },
+  "items": [
+    {
+      "id": "1359571180",
+      "name": "actions",
+      "repository": "mojealterego/actions",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 123,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357712063",
+      "name": "agent-command-center-sdk",
+      "repository": "mojealterego/agent-command-center-sdk",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 60168,
+      "groups": [
+        "agents"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357729157",
+      "name": "Agent-God-Level-Omega",
+      "repository": "mojealterego/Agent-God-Level-Omega",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 2043,
+      "groups": [
+        "agents"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357704336",
+      "name": "agent-learning-kit",
+      "repository": "mojealterego/agent-learning-kit",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 41362,
+      "groups": [
+        "agents"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357711355",
+      "name": "agent-opt",
+      "repository": "mojealterego/agent-opt",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 26403,
+      "groups": [
+        "agents"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1359725907",
+      "name": "AgentGPT",
+      "repository": "mojealterego/AgentGPT",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 84684,
+      "groups": [
+        "agents"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358318227",
+      "name": "Agentic-Cinema-The-Blockbuster-Hackathon",
+      "repository": "mojealterego/Agentic-Cinema-The-Blockbuster-Hackathon",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 45,
+      "groups": [
+        "agents"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358349430",
+      "name": "Agents-for-Humans-Hackathon",
+      "repository": "mojealterego/Agents-for-Humans-Hackathon",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 191,
+      "groups": [
+        "agents"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357711795",
+      "name": "agy-claude-plugin",
+      "repository": "mojealterego/agy-claude-plugin",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 9,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1140856091",
+      "name": "ai-game-builder",
+      "repository": "mojealterego/ai-game-builder",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 520,
+      "groups": [
+        "creative"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357857042",
+      "name": "aider",
+      "repository": "mojealterego/aider",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 140383,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358005203",
+      "name": "Alibaba-Grants",
+      "repository": "mojealterego/Alibaba-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 130,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358074600",
+      "name": "Anthropic-Grants",
+      "repository": "mojealterego/Anthropic-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 36,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1163178120",
+      "name": "AURELIS-AI",
+      "repository": "mojealterego/AURELIS-AI",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 708,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358350368",
+      "name": "CALL-E-Your-Code-Is-Calling-Hacktown",
+      "repository": "mojealterego/CALL-E-Your-Code-Is-Calling-Hacktown",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 445,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1168111625",
+      "name": "CCR-WORLD",
+      "repository": "mojealterego/CCR-WORLD",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 426,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358697616",
+      "name": "ChatGPT-CodeReview",
+      "repository": "mojealterego/ChatGPT-CodeReview",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 7208,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1290578026",
+      "name": "chrome-devtools-mcp",
+      "repository": "mojealterego/chrome-devtools-mcp",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 8861,
+      "groups": [
+        "mcp"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357985939",
+      "name": "cli",
+      "repository": "mojealterego/cli",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 2292,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357710349",
+      "name": "cookbooks",
+      "repository": "mojealterego/cookbooks",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 58972,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1168459738",
+      "name": "Cz-owiek-Roku",
+      "repository": "mojealterego/Cz-owiek-Roku",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 4394,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1165321691",
+      "name": "CzatBotSingularity",
+      "repository": "mojealterego/CzatBotSingularity",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 1,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1168182020",
+      "name": "Desktop-AAA-Game-Builder-No-Code",
+      "repository": "mojealterego/Desktop-AAA-Game-Builder-No-Code",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 46,
+      "groups": [
+        "creative"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1168116351",
+      "name": "Desktop-AAA-Game-Builder-No-Code-",
+      "repository": "mojealterego/Desktop-AAA-Game-Builder-No-Code-",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 2,
+      "groups": [
+        "creative"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1188074023",
+      "name": "desktop-tutorial",
+      "repository": "mojealterego/desktop-tutorial",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 2,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357709860",
+      "name": "docs",
+      "repository": "mojealterego/docs",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 351089,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356360944",
+      "name": "element-x-android",
+      "repository": "mojealterego/element-x-android",
+      "branch": "develop",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 119196,
+      "groups": [
+        "android"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357986834",
+      "name": "elevenlabs-android",
+      "repository": "mojealterego/elevenlabs-android",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 559,
+      "groups": [
+        "android"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357986416",
+      "name": "elevenlabs-js",
+      "repository": "mojealterego/elevenlabs-js",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 8531,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357988176",
+      "name": "elevenlabs-mcp",
+      "repository": "mojealterego/elevenlabs-mcp",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 579,
+      "groups": [
+        "mcp"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357988372",
+      "name": "elevenlabs-mcp-player",
+      "repository": "mojealterego/elevenlabs-mcp-player",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 210,
+      "groups": [
+        "mcp"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357988627",
+      "name": "elevenlabs-n8n",
+      "repository": "mojealterego/elevenlabs-n8n",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 255,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357986645",
+      "name": "elevenlabs-python",
+      "repository": "mojealterego/elevenlabs-python",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 7676,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357985714",
+      "name": "elevenlabs-swift-sdk",
+      "repository": "mojealterego/elevenlabs-swift-sdk",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 654,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1167758394",
+      "name": "enklayve",
+      "repository": "mojealterego/enklayve",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 1337,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357987288",
+      "name": "examples",
+      "repository": "mojealterego/examples",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 42651,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358070946",
+      "name": "Fellowship-Grants",
+      "repository": "mojealterego/Fellowship-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 87,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358015054",
+      "name": "Feng-Grants",
+      "repository": "mojealterego/Feng-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 1,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1288960035",
+      "name": "fotografaandrzej333.github.io",
+      "repository": "mojealterego/fotografaandrzej333.github.io",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 1,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357862159",
+      "name": "free-claude-code",
+      "repository": "mojealterego/free-claude-code",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 10847,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357530170",
+      "name": "future-agi",
+      "repository": "mojealterego/future-agi",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 124188,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357712644",
+      "name": "futureagi-mcp-vscode",
+      "repository": "mojealterego/futureagi-mcp-vscode",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 35,
+      "groups": [
+        "mcp"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357710559",
+      "name": "futureagi-sdk",
+      "repository": "mojealterego/futureagi-sdk",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 25471,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1360133411",
+      "name": "getbelmo",
+      "repository": "mojealterego/getbelmo",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 109,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357734677",
+      "name": "gpt_mobile",
+      "repository": "mojealterego/gpt_mobile",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 8999,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356359595",
+      "name": "gptAssist",
+      "repository": "mojealterego/gptAssist",
+      "branch": "master",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 622,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357718118",
+      "name": "hackGPT",
+      "repository": "mojealterego/hackGPT",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 63181,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356358457",
+      "name": "hermes-mobile",
+      "repository": "mojealterego/hermes-mobile",
+      "branch": "dev",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 5050,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357987573",
+      "name": "homebrew-tap",
+      "repository": "mojealterego/homebrew-tap",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 5,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358078208",
+      "name": "Hound-Grants",
+      "repository": "mojealterego/Hound-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 115,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358605731",
+      "name": "IBM-Cloud-automation",
+      "repository": "mojealterego/IBM-Cloud-automation",
+      "branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "size_kib": 397,
+      "groups": [
+        "infra"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358023715",
+      "name": "ID-Xbox-Grants",
+      "repository": "mojealterego/ID-Xbox-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 35,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1167744868",
+      "name": "Kalynt",
+      "repository": "mojealterego/Kalynt",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 8739,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1165308049",
+      "name": "kernel-browser-automation-starter",
+      "repository": "mojealterego/kernel-browser-automation-starter",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 169,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1359890823",
+      "name": "Knowledge-projects",
+      "repository": "mojealterego/Knowledge-projects",
+      "branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "size_kib": 38389,
+      "groups": [
+        "memory"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357698804",
+      "name": "Local-Diffusion",
+      "repository": "mojealterego/Local-Diffusion",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 59670,
+      "groups": [
+        "creative"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357732277",
+      "name": "LocalAI",
+      "repository": "mojealterego/LocalAI",
+      "branch": "master",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 99344,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357509576",
+      "name": "locally-uncensored",
+      "repository": "mojealterego/locally-uncensored",
+      "branch": "master",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 32146,
+      "groups": [
+        "android"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357971952",
+      "name": "Longview-Philanthropy-Grant",
+      "repository": "mojealterego/Longview-Philanthropy-Grant",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 101,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1167724782",
+      "name": "lucidrag",
+      "repository": "mojealterego/lucidrag",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 168150,
+      "groups": [
+        "memory"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1168830871",
+      "name": "Man-in-the-year",
+      "repository": "mojealterego/Man-in-the-year",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 18,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358020082",
+      "name": "MATS-Grants",
+      "repository": "mojealterego/MATS-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 94,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1359728943",
+      "name": "mcp-coding-agent",
+      "repository": "mojealterego/mcp-coding-agent",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 88,
+      "groups": [
+        "mcp",
+        "agents"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357910215",
+      "name": "MCP-Server-Eleven-Labs",
+      "repository": "mojealterego/MCP-Server-Eleven-Labs",
+      "branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "size_kib": 119,
+      "groups": [
+        "mcp",
+        "infra"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356181671",
+      "name": "mini-mobile-7",
+      "repository": "mojealterego/mini-mobile-7",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 267,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357712235",
+      "name": "n8n-nodes-futureagi",
+      "repository": "mojealterego/n8n-nodes-futureagi",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 857,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358351428",
+      "name": "Nebius-x-NVIDIA-Global-AI-Hackathon",
+      "repository": "mojealterego/Nebius-x-NVIDIA-Global-AI-Hackathon",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 75,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358053386",
+      "name": "Neo-residency-Grants",
+      "repository": "mojealterego/Neo-residency-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 73,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356359065",
+      "name": "ODYN-AI",
+      "repository": "mojealterego/ODYN-AI",
+      "branch": "codex/termux-five-goals",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 2138980,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356291863",
+      "name": "omega-x-neuromesh",
+      "repository": "mojealterego/omega-x-neuromesh",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 193,
+      "groups": [
+        "inference"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356021096",
+      "name": "omega7-messenger",
+      "repository": "mojealterego/omega7-messenger",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 307,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357443978",
+      "name": "OmniMAS-Advanced",
+      "repository": "mojealterego/OmniMAS-Advanced",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 41,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356421392",
+      "name": "openai-cookbook",
+      "repository": "mojealterego/openai-cookbook",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 962737,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1280956089",
+      "name": "OpenCodeEnterprise",
+      "repository": "mojealterego/OpenCodeEnterprise",
+      "branch": "master",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 276,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357985498",
+      "name": "packages",
+      "repository": "mojealterego/packages",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 10688,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357987054",
+      "name": "plugin",
+      "repository": "mojealterego/plugin",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 526,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357730465",
+      "name": "pocketpal-ai",
+      "repository": "mojealterego/pocketpal-ai",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 51476,
+      "groups": [
+        "android"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357743068",
+      "name": "Problemy-milenijne",
+      "repository": "mojealterego/Problemy-milenijne",
+      "branch": "main",
+      "visibility": "private",
+      "archived": false,
+      "size_kib": 640,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1359409531",
+      "name": "Rap-Agent",
+      "repository": "mojealterego/Rap-Agent",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 106,
+      "groups": [
+        "agents"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1167743862",
+      "name": "reor",
+      "repository": "mojealterego/reor",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 98281,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357705782",
+      "name": "ride-voice-agent",
+      "repository": "mojealterego/ride-voice-agent",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 157,
+      "groups": [
+        "agents",
+        "creative"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358040404",
+      "name": "Roblox-Grants",
+      "repository": "mojealterego/Roblox-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 91,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357987753",
+      "name": "scoop-bucket",
+      "repository": "mojealterego/scoop-bucket",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 2,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356360566",
+      "name": "simplex-chat",
+      "repository": "mojealterego/simplex-chat",
+      "branch": "stable",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 453028,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357710846",
+      "name": "simulate-sdk",
+      "repository": "mojealterego/simulate-sdk",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 96869,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357986182",
+      "name": "skills",
+      "repository": "mojealterego/skills",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 911,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358045195",
+      "name": "South-Park-Grants",
+      "repository": "mojealterego/South-Park-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 64,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357698982",
+      "name": "Stable-Diffusion-KMP",
+      "repository": "mojealterego/Stable-Diffusion-KMP",
+      "branch": "master",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 81910,
+      "groups": [
+        "creative"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1356365070",
+      "name": "strykerapp",
+      "repository": "mojealterego/strykerapp",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 16946,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1165393418",
+      "name": "system-prompts-and-models-of-ai-tools",
+      "repository": "mojealterego/system-prompts-and-models-of-ai-tools",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 1343,
+      "groups": [
+        "inference"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357734158",
+      "name": "threema-android",
+      "repository": "mojealterego/threema-android",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 114261,
+      "groups": [
+        "android"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357700189",
+      "name": "ToolNeuron",
+      "repository": "mojealterego/ToolNeuron",
+      "branch": "re-write",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 1019414,
+      "groups": [
+        "inference"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357710181",
+      "name": "traceAI",
+      "repository": "mojealterego/traceAI",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 52482,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1167725711",
+      "name": "tuskbot",
+      "repository": "mojealterego/tuskbot",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 12766,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357987960",
+      "name": "ui",
+      "repository": "mojealterego/ui",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 19059,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1168234143",
+      "name": "ULTIMATE-APP",
+      "repository": "mojealterego/ULTIMATE-APP",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 74,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357989087",
+      "name": "unity",
+      "repository": "mojealterego/unity",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 4107,
+      "groups": [
+        "creative"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1358031602",
+      "name": "Unity-Grants",
+      "repository": "mojealterego/Unity-Grants",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 24,
+      "groups": [
+        "creative"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1357440898",
+      "name": "wda-photo-agent",
+      "repository": "mojealterego/wda-photo-agent",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 38,
+      "groups": [
+        "agents",
+        "creative"
+      ],
+      "review": "metadata_only",
+      "enabled": false
+    },
+    {
+      "id": "1168513598",
+      "name": "wifi-densepose",
+      "repository": "mojealterego/wifi-densepose",
+      "branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "size_kib": 8142,
+      "groups": [],
+      "review": "metadata_only",
+      "enabled": false
+    }
+  ]
+}
